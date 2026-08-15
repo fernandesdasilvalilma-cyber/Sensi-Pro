@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #050505;
+    color: #FFFFFF;
+    overflow-x: hidden;
+  }
+}
+
+.font-gamer {
+  font-family: 'Orbitron', 'Rajdhani', sans-serif;
+}
+
+.font-tech {
+  font-family: 'Rajdhani', sans-serif;
+}
+
+/* Custom Gamer Glow Effects */
+.glow-orange {
+  box-shadow: 0 0 20px rgba(255, 106, 0, 0.45);
+}
+
+.glow-orange-sm {
+  box-shadow: 0 0 10px rgba(255, 106, 0, 0.35);
+}
+
+.glow-orange-lg {
+  box-shadow: 0 0 35px rgba(255, 106, 0, 0.6);
+}
+
+.text-glow {
+  text-shadow: 0 0 12px rgba(255, 106, 0, 0.7);
+}
+
+.text-glow-white {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.border-glow {
+  border-color: #FF6A00;
+  box-shadow: inset 0 0 10px rgba(255, 106, 0, 0.2), 0 0 15px rgba(255, 106, 0, 0.25);
+}
+
+/* Glass & Card styling */
+.gamer-card {
+  background-color: #111111;
+  border: 1px solid rgba(255, 106, 0, 0.2);
+  border-radius: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.gamer-card:hover {
+  border-color: rgba(255, 106, 0, 0.45);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8), 0 0 15px rgba(255, 106, 0, 0.15);
+}
+
+/* Custom Range Slider */
+input[type=range] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #1a1a1a;
+  border-radius: 9999px;
+  height: 8px;
+  outline: none;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #FF6A00;
+  cursor: pointer;
+  box-shadow: 0 0 10px #FF6A00;
+  border: 2px solid #ffffff;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 16px #FF8A00;
+}
+
+input[type=range]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #FF6A00;
+  cursor: pointer;
+  box-shadow: 0 0 10px #FF6A00;
+  border: 2px solid #ffffff;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF6A00;
+}
+

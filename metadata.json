@@ -1,0 +1,6 @@
+{
+  "name": "FF SENSI PRO",
+  "description": "Gerador e controlador avançado de sensibilidade para Free Fire com motor de cálculo determinístico, ajuste automático, perfis de DPI e otimização gamer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
